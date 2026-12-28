@@ -1,70 +1,42 @@
-<div align="center">
+# Hi, I'm Ghassen Siala
 
-# Hi, I'm Ghassen
+### AI Engineer: I build LLM applications and deploy them to the cloud.
 
-### AI Engineer in the Making — LLM Applications · RAG · Agents · Cloud
+I'm a software engineering student in Tunisia. I work on the full path of an AI product: retrieval and agents, the API
+behind them, tests, and the infrastructure that runs it all.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=58A6FF&center=true&width=600&lines=Building+AI+Applications+End-to-End;RAG+%26+Vector+Search;LLM+Agents+with+LangGraph;Azure+%2F+Cloud-Native+with+Supabase+%26+Neon)](https://git.io/typing-svg)
+[LinkedIn](https://www.linkedin.com/in/ghassen-siala-35572b296) · [Email](mailto:ghassensiala12@gmail.com)
 
-</div>
+## Featured projects
 
-I'm a software engineering student working toward AI engineering. I build AI applications end to end: LLM orchestration and RAG pipelines on the backend, cloud infrastructure, and the frontends people actually use. Most of my repos are full-stack AI systems, and that's deliberate. It's how I learn prompting, retrieval, agent design, and the production work nobody talks about.
+### [Audit Copilot](https://github.com/Gaston202/audit-copilot)
+**Automated IT audit testing with LLM-drafted findings, on Azure.**
+A tested rule engine finds the exceptions, and an LLM drafts the finding for an auditor to review. I built the
+application, wrote the infrastructure in Bicep and set up CI/CD with passwordless OIDC login.
+`FastAPI` `Next.js` `Ollama` `Azure Container Apps` `Bicep` `GitHub Actions` `Docker`
 
+### [Career Copilot](https://github.com/Gaston202/career-copilot)
+**AI career assistant with hybrid RAG and a LangGraph chatbot.** *Team project*
+I worked mainly on the FastAPI backend, the chatbot, the RAG roadmaps, the CV analysis and most of the mobile app.
+`LangGraph` `pgvector` `FastAPI` `Supabase` `React Native`
 
+### [BTC LLM Agent](https://github.com/Gaston202/btc-llm-agent)
+**Can machine learning predict Bitcoin's next move? A careful, honest answer.** *Team project*
+Nine models, walk-forward validation, leakage tests and significance tests, plus an LLM agent trading a simulated
+portfolio. I worked mainly on model training and evaluation, the final agent and the dashboard.
+`LightGBM` `scikit-learn` `Optuna` `LLM agent` `FastAPI` `Docker`
 
-## ◆ AI & Cloud Tech Stack
+## What I work with
 
-| Layer | Technologies |
+| | |
 |---|---|
-| **LLM / Agents** | LangChain, LangGraph, OpenRouter, Ollama, Prompt Engineering |
-| **RAG / Vector** | pgvector, HNSW, text-embedding-3-small, hybrid retrieval, chunking |
-| **Backend** | Python, FastAPI, Node.js, TypeScript, REST APIs |
-| **Cloud / DB** | Azure (Container Apps, ACR, Key Vault, App Insights, Bicep IaC, OIDC), Supabase (Postgres + Auth + RLS), Neon Postgres, Redis, Docker |
-| **Frontend** | Next.js, React Native (Expo), Vue, TypeScript |
-| **Data / ML** | pandas, Jupyter, NumPy, HMM, scikit-learn workflows, InfluxDB |
+| **LLM applications** | LangGraph, LangChain, RAG, pgvector, Ollama, OpenRouter |
+| **Cloud and DevOps** | Azure Container Apps, Bicep, Key Vault, Docker, GitHub Actions |
+| **Backend and data** | Python, FastAPI, PostgreSQL, Redis, pandas, scikit-learn |
+| **Frontend** | TypeScript, Next.js, React Native |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Bicep](https://img.shields.io/badge/Bicep-519ADE?style=for-the-badge&logo=azure&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+## Other projects
 
----
-
-## ◆ GitHub Stats
-
-<div align="center">
-
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gaston202&theme=dracula)
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Gaston202&theme=dracula&hide_border=false)
-
-</div>
-
----
-
-## ✉️ Get in Touch
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ghassensiala12@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghassen-siala-35572b296)
-
----
-
-<div align="center">
-
-![](https://komarev.com/ghpvc/?username=Gaston202&color=blueviolet)
-
-*Learning AI engineering by shipping real projects.*
-
-</div>
+- [NetworksProject](https://github.com/Gaston202/NetworksProject): hospital management system with FastAPI and React behind nginx on Linux VMs
+- [bomberman-arena](https://github.com/Gaston202/bomberman-arena): multiplayer game over raw TCP and UDP sockets
+- [Saffarni](https://github.com/Gaston202/Saffarni): travel planning platform, [live here](https://saffarni-e6a8.vercel.app)
