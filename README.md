@@ -26,6 +26,12 @@ application, wrote the infrastructure in Bicep and set up CI/CD with passwordles
 I worked mainly on the FastAPI backend, the chatbot, the RAG roadmaps, the CV analysis and most of the mobile app.
 `LangGraph` `pgvector` `FastAPI` `Supabase` `React Native`
 
+### DISC Analyzer
+**Turns personality assessment PDFs into development plans, using only local models.** *Team internship project, private code*
+A vision-language model reads the charts, fixed rules calculate the scores, and a local LLM writes the action plan as
+validated JSON. I worked mainly on the PDF extraction, the LLM layer, the PDF reports and much of the Angular interface.
+`Qwen3` `Ollama` `Vision-language model` `FastAPI` `Pydantic` `MongoDB` `Angular`
+
 ### [BTC LLM Agent](https://github.com/Gaston202/btc-llm-agent)
 **Can machine learning predict Bitcoin's next move? A careful, honest answer.** *Team project*
 Nine models, walk-forward validation, leakage tests and significance tests, plus an LLM agent trading a simulated
