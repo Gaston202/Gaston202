@@ -9,7 +9,8 @@
 
 </div>
 
-I'm a software engineering student in Tunisia. I work on the full path of an AI product: retrieval and agents, the API
+I'm a software engineering student in Tunisia, currently working part-time as a **Software Engineer at Clauze**, a legal AI
+company. I work on the full path of an AI product: retrieval and agents, the API
 behind them, tests, and the infrastructure that runs it all.
 
 ## Featured projects
